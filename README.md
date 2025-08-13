@@ -1,5 +1,15 @@
 # 🔌 Smart Gesture-Controlled Switch System using IoT
 
+## 👥 Project Team
+**Group Name:** Smart Innovators (IoT Specialization)  
+**Members:**
+- Jathin Nyatha and VarunRao*(Firmware Development, Gesture Logic, Hardware Integration)*
+- Shuklatha Emmadi and VarunRao *(Circuit Design, Wiring & Assembly)*
+- Sanjana *(Testing, Documentation)*
+- Sindhuja*(Presentation & Demonstration)*
+
+---
+
 ## 🎯 Objective
 
 To enable users to control electronic devices through automatic hand gestures, providing a convenient and hands-free interface for managing various functionalities.
@@ -67,15 +77,14 @@ An IoT-based gesture-controlled switch promotes contactless interaction, ideal f
 
 ## 📁 Project Structure
 
-```
 smart-gesture-controlled-switch/
 ├── main.ino
 ├── README.md
 ├── assets/
-│   ├── demo.gif
-│   └── flowchart.png
+│ ├── demo.gif
+│ └── flowchart.png
 ├── docs/
-│   └── Smart Gesture-controlled Switch System using IoT.pptx
+│ └── Smart Gesture-controlled Switch System using IoT.pptx
 ├── LICENSE
 └── .gitignore
-```
+
